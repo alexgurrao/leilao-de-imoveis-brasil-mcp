@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "br.com.leilaodeimoveisbr/leilao-de-imoveis-brasil",
+  "description": "Imóveis reais em leilão no Brasil com link oficial, guias e dados datados do mercado.",
+  "title": "Leilão de Imóveis Brasil",
+  "version": "1.0.0",
+  "websiteUrl": "https://leilaodeimoveisbr.com.br/conectar",
+  "repository": {
+    "url": "https://github.com/alexgurrao/leilao-de-imoveis-brasil-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://leilaodeimoveisbr.com.br/mcp"
+    }
+  ]
+}
