@@ -1,5 +1,7 @@
 # Leilão de Imóveis Brasil MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-alexgurrao-leilao-de-imoveis-brasil-mcp-2849a140/badge.svg)](https://www.tensorblock.co/mcp/servers/github-alexgurrao-leilao-de-imoveis-brasil-mcp-2849a140)
+
 Servidor MCP remoto e gratuito do [Leilão de Imóveis Brasil](https://leilaodeimoveisbr.com.br/) para buscar imóveis reais em leilão em todo o Brasil, com lance, avaliação, desconto, data de encerramento e link oficial do leiloeiro ou banco. Somente leitura, sem login e sem chave de API.
 
 - **Endpoint:** `https://leilaodeimoveisbr.com.br/mcp` (Streamable HTTP)
